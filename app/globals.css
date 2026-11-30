@@ -1,0 +1,247 @@
+@import "tailwindcss";
+
+:root {
+  --background: #090807;
+  --foreground: #f6f1ea;
+}
+
+@theme inline {
+  --color-bg: #090807;
+  --color-raised: #141210;
+  --color-ink: #f6f1ea;
+  --color-muted: #a39a92;
+  --color-accent: #d5272d;
+  --color-deep: #7a1418;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, "Times New Roman", serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+  background: #090807;
+  scrollbar-color: #3a2224 #090807;
+}
+
+body {
+  background: #090807;
+  color: #f6f1ea;
+  font-family: var(--font-sans);
+  font-size: 1rem;
+  letter-spacing: -0.011em;
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+  -webkit-text-size-adjust: 100%;
+}
+
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
+.type-kicker {
+  font-size: 0.68rem;
+  letter-spacing: 0.2em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.type-display {
+  font-family: var(--font-serif);
+  font-size: clamp(2.7rem, 1.15rem + 6.2vw, 6.4rem);
+  line-height: 0.9;
+  letter-spacing: -0.045em;
+}
+
+.type-title {
+  font-family: var(--font-serif);
+  font-size: clamp(2.15rem, 1.2rem + 3.6vw, 4.5rem);
+  line-height: 0.96;
+  letter-spacing: -0.035em;
+}
+
+.frame {
+  width: 100%;
+  max-width: 1440px;
+  margin-inline: auto;
+}
+
+/* 1080p LCD and LED */
+@media (min-width: 1600px) {
+  .frame {
+    max-width: 1560px;
+  }
+}
+
+/* QHD monitors and 1080p sets viewed large */
+@media (min-width: 1920px) {
+  .frame {
+    max-width: 1760px;
+  }
+
+  .type-display {
+    font-size: clamp(6.2rem, 3rem + 2.2vw, 7.6rem);
+  }
+
+  .type-title {
+    font-size: clamp(4.2rem, 2rem + 1.5vw, 5.4rem);
+  }
+}
+
+/* 1440p LED */
+@media (min-width: 2400px) {
+  .frame {
+    max-width: 2120px;
+  }
+
+  .type-display {
+    font-size: clamp(7.2rem, 2.5rem + 2vw, 9rem);
+  }
+
+  .type-title {
+    font-size: clamp(4.8rem, 2rem + 1.4vw, 6.2rem);
+  }
+}
+
+/* 4K LED and ultrawide */
+@media (min-width: 3200px) {
+  .frame {
+    max-width: 2800px;
+  }
+
+  .type-display {
+    font-size: clamp(8rem, 2rem + 1.8vw, 10.5rem);
+  }
+
+  .type-title {
+    font-size: clamp(5.4rem, 2rem + 1.2vw, 7rem);
+  }
+}
+
+.type-lead {
+  font-size: clamp(0.98rem, 0.94rem + 0.2vw, 1.0625rem);
+  line-height: 1.65;
+}
+
+@media (min-width: 768px) {
+  .type-kicker {
+    font-size: 0.7rem;
+    letter-spacing: 0.28em;
+  }
+}
+
+::selection {
+  background: #d5272d;
+  color: #ffffff;
+}
+
+:focus-visible {
+  outline: 1px solid #d5272d;
+  outline-offset: 3px;
+}
+
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: 1rem;
+  z-index: 80;
+  transform: translateY(-160%);
+  background: #d5272d;
+  color: #ffffff;
+  padding: 0.65rem 0.9rem;
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+.grain {
+  background-image: radial-gradient(rgba(246, 241, 234, 0.05) 0.6px, transparent 0.6px);
+  background-size: 3px 3px;
+}
+
+@keyframes rook-drift {
+  from {
+    transform: translateY(-7%);
+  }
+  to {
+    transform: translateY(7%);
+  }
+}
+
+.plate-drift {
+  animation: rook-drift 8s ease-in-out infinite alternate;
+}
+
+@keyframes rook-bg {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.03);
+  }
+}
+
+.hero-scene {
+  background-image: url("/hero-bg.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: 84% 18%;
+}
+
+@media (min-width: 768px) {
+  .hero-scene {
+    background-position: 78% 32%;
+  }
+}
+
+@media (min-width: 1280px) {
+  .hero-scene {
+    background-position: 72% 38%;
+  }
+}
+
+.hero-read {
+  background: linear-gradient(180deg, rgba(9, 8, 7, 0.15) 0%, rgba(9, 8, 7, 0.2) 34%, rgba(9, 8, 7, 0.88) 68%, #090807 100%);
+}
+
+@media (min-width: 768px) {
+  .hero-read {
+    background: linear-gradient(90deg, rgba(9, 8, 7, 0.92) 0%, rgba(9, 8, 7, 0.55) 32%, rgba(9, 8, 7, 0.08) 58%, transparent 74%);
+  }
+}
+
+.scene-bg {
+  transform-origin: 74% 36%;
+  animation: rook-bg 22s ease-in-out infinite alternate;
+}
+
+.art-scroll {
+  scrollbar-color: #7a1418 transparent;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .plate-drift,
+  .scene-bg {
+    animation: none;
+  }
+
+  .timeline-line {
+    transform: none !important;
+  }
+}
