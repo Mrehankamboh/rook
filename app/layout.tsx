@@ -1,6 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Geist, Instrument_Serif } from "next/font/google";
+import { Bodoni_Moda, Geist } from "next/font/google";
 import "./globals.css";
 
 const sans = Geist({
@@ -9,10 +9,10 @@ const sans = Geist({
   display: "swap",
 });
 
-const serif = Instrument_Serif({
-  variable: "--font-instrument-serif",
+const serif = Bodoni_Moda({
+  variable: "--font-bodoni",
   subsets: ["latin"],
-  weight: "400",
+  weight: ["400", "500"],
   style: ["normal", "italic"],
   display: "swap",
 });

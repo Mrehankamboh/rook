@@ -75,21 +75,29 @@ export const experience = [
   {
     year: "2014",
     role: "First studio desk",
+    place: "Lisbon",
+    focus: "Identity",
     line: "A two-person room. Identity work for houses that wanted less, not more.",
   },
   {
     year: "2018",
     role: "Brand systems",
+    place: "Lisbon",
+    focus: "Rules",
     line: "Type, color, and rules written so other people could use them without us.",
   },
   {
     year: "2022",
     role: "Sites as the main surface",
+    place: "Lisbon",
+    focus: "Websites",
     line: "Design and front-end in the same room, so the page matches the sketch.",
   },
   {
     year: "2026",
     role: "Art practice",
+    place: "Lisbon",
+    focus: "Plates",
     line: "Plates and campaigns held to the same standard as the interface.",
   },
 ] as const;

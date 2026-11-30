@@ -15,7 +15,7 @@
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
-  --font-serif: var(--font-instrument-serif), ui-serif, Georgia, "Times New Roman", serif;
+  --font-serif: var(--font-bodoni), ui-serif, Georgia, "Times New Roman", serif;
 }
 
 html {
@@ -56,9 +56,9 @@ p {
 
 .type-display {
   font-family: var(--font-serif);
-  font-size: clamp(2.7rem, 1.15rem + 6.2vw, 6.4rem);
-  line-height: 0.9;
-  letter-spacing: -0.045em;
+  font-size: clamp(3.5rem, 0.4rem + 8.4vw, 8.75rem);
+  line-height: 0.86;
+  letter-spacing: -0.05em;
 }
 
 .type-title {
@@ -88,7 +88,7 @@ p {
   }
 
   .type-display {
-    font-size: clamp(6.2rem, 3rem + 2.2vw, 7.6rem);
+    font-size: clamp(10rem, 1rem + 8.2vw, 13rem);
   }
 
   .type-title {
@@ -103,7 +103,7 @@ p {
   }
 
   .type-display {
-    font-size: clamp(7.2rem, 2.5rem + 2vw, 9rem);
+    font-size: clamp(11.5rem, 4rem + 3.4vw, 14rem);
   }
 
   .type-title {
@@ -118,7 +118,7 @@ p {
   }
 
   .type-display {
-    font-size: clamp(8rem, 2rem + 1.8vw, 10.5rem);
+    font-size: clamp(14rem, 4rem + 2.6vw, 17rem);
   }
 
   .type-title {
@@ -225,10 +225,6 @@ p {
 .scene-bg {
   transform-origin: 74% 36%;
   animation: rook-bg 22s ease-in-out infinite alternate;
-}
-
-.art-scroll {
-  scrollbar-color: #7a1418 transparent;
 }
 
 @media (prefers-reduced-motion: reduce) {

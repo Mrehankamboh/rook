@@ -61,7 +61,7 @@ export function PageRefresh() {
         className="mt-6 block h-px w-36 origin-left bg-accent"
         initial={{ scaleX: 0 }}
         animate={{ scaleX: 1 }}
-        transition={{ duration: 0.7, delay: 0.55, ease }}
+        transition={{ duration: 0.7, delay: 0.72, ease }}
       />
     </motion.div>
   );

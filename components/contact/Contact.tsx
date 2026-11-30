@@ -48,19 +48,27 @@ export function Contact() {
     <section id="contact" className="scroll-mt-24 border-t border-white/10 px-4 py-16 sm:scroll-mt-28 sm:px-8 sm:py-24 lg:px-12 lg:py-32">
       <div className="frame mx-auto grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-5 lg:pt-2">
-          <p className="type-kicker text-accent">Contact</p>
+          <p className="type-kicker text-accent">
+            <LineReveal>Contact</LineReveal>
+          </p>
           <h2 className="type-title mt-4 max-w-[8ch]">
             <LineReveal>Start a</LineReveal>
             <LineReveal delay={0.08}>project.</LineReveal>
           </h2>
           <p className="type-lead mt-5 max-w-md text-muted">
-            Tell us what you are making. We read every note and reply within two working days. If we are not the right studio, we will say so.
+            <LineReveal delay={0.12}>
+              Tell us what you are making. We read every note and reply within two working days. If we are not the right studio, we will say so.
+            </LineReveal>
           </p>
           <dl className="mt-10 grid gap-6 border-t border-white/10 pt-8">
             {facts.map((item) => (
               <div key={item.label}>
-                <dt className="type-kicker text-accent">{item.label}</dt>
-                <dd className="mt-2 text-base text-ink">{item.value}</dd>
+                <dt className="type-kicker text-accent">
+                  <LineReveal>{item.label}</LineReveal>
+                </dt>
+                <dd className="mt-2 text-base text-ink">
+                  <LineReveal delay={0.06}>{item.value}</LineReveal>
+                </dd>
               </div>
             ))}
           </dl>
@@ -71,12 +79,18 @@ export function Contact() {
             <div className="rounded-[calc(1.75rem-1px)] bg-[radial-gradient(90%_80%_at_100%_0%,rgba(213,39,45,0.14),transparent_46%),#141210] p-6 sm:p-9">
               {sent ? (
                 <div>
-                  <p className="type-kicker text-accent">Received</p>
+                  <p className="type-kicker text-accent">
+                    <LineReveal>Received</LineReveal>
+                  </p>
                   <p className="mt-4 font-serif text-[clamp(2.2rem,4vw,3.2rem)] leading-none tracking-[-0.03em]">
-                    Message <span className="italic text-accent">noted.</span>
+                    <LineReveal>
+                      Message <span className="italic text-accent">noted.</span>
+                    </LineReveal>
                   </p>
                   <p className="type-lead mt-4 max-w-md text-muted">
-                    We reply within two working days. If it is urgent, write to the studio directly.
+                    <LineReveal delay={0.08}>
+                      We reply within two working days. If it is urgent, write to the studio directly.
+                    </LineReveal>
                   </p>
                   <button
                     type="button"
@@ -95,7 +109,7 @@ export function Contact() {
                   <Field label="Company" name="company" autoComplete="organization" optional />
                   <div>
                     <label htmlFor="project" className="type-kicker mb-2 block text-muted">
-                      Project type
+                      <LineReveal>Project type</LineReveal>
                     </label>
                     <select
                       id="project"
@@ -121,7 +135,7 @@ export function Contact() {
                   </div>
                   <div>
                     <label htmlFor="message" className="type-kicker mb-2 block text-muted">
-                      Message
+                      <LineReveal>Message</LineReveal>
                     </label>
                     <textarea
                       id="message"
@@ -174,8 +188,10 @@ function Field({
   return (
     <div>
       <label htmlFor={name} className="type-kicker mb-2 block text-muted">
-        {label}
-        {optional ? <span className="tracking-normal text-muted/70 normal-case"> — optional</span> : null}
+        <LineReveal>
+          {label}
+          {optional ? <span className="tracking-normal text-muted/70 normal-case"> — optional</span> : null}
+        </LineReveal>
       </label>
       <input
         id={name}

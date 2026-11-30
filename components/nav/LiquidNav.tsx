@@ -2,6 +2,7 @@
 
 import { motion, useReducedMotion } from "framer-motion";
 import { useCallback, useEffect, useRef, useState } from "react";
+import { LineReveal } from "@/components/motion/LineReveal";
 import { navLinks } from "@/lib/content";
 
 type Box = { x: number; y: number; w: number; h: number };
@@ -161,7 +162,7 @@ export function LiquidNav({
             }}
             onClick={() => onPick?.()}
           >
-            {link.label}
+            <LineReveal inline>{link.label}</LineReveal>
           </a>
         </li>
       ))}
