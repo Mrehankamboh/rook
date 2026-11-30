@@ -1,6 +1,6 @@
 "use client";
 
-import { LineReveal, RefreshWord } from "@/components/motion/LineReveal";
+import { LineReveal } from "@/components/motion/LineReveal";
 import { art } from "@/lib/content";
 
 export function Art() {
@@ -11,18 +11,16 @@ export function Art() {
       <div className="mx-auto frame">
         <div className="flex flex-wrap items-end justify-between gap-8 border-b border-white/10 pb-8">
           <div className="max-w-xl">
-            <p className="type-kicker text-accent">
-              <LineReveal>Art</LineReveal>
-            </p>
+            <p className="type-kicker text-accent">Art</p>
             <h2 className="type-title mt-4">
               <LineReveal delay={0.06}>Plates.</LineReveal>
             </h2>
             <p className="mt-5 max-w-md text-base leading-relaxed text-ink/75">
-              <LineReveal delay={0.14}>Five studies in black, warm paper, and one red. Each plate holds a single gesture.</LineReveal>
+              Five studies in black, warm paper, and one red. Each plate holds a single gesture.
             </p>
           </div>
           <p className="font-serif text-[clamp(3.2rem,4vw,4.75rem)] leading-none tracking-[-0.04em] text-white/20">
-            <RefreshWord text="05" mode="view" />
+            05
           </p>
         </div>
 
@@ -64,15 +62,11 @@ function Plate({
       <div className="mt-4 border-t border-white/10 pt-3 transition-colors duration-300 group-hover:border-accent">
         <div className="flex items-baseline justify-between gap-4">
           <h3 className="font-serif text-[clamp(1.65rem,1.25rem+0.7vw,2.15rem)] leading-none tracking-[-0.03em] transition-colors duration-300 group-hover:text-accent">
-            <LineReveal>{plate.title}</LineReveal>
+            {plate.title}
           </h3>
-          <span className="font-serif text-lg leading-none text-accent">
-            <LineReveal>{plate.index}</LineReveal>
-          </span>
+          <span className="font-serif text-lg leading-none text-accent">{plate.index}</span>
         </div>
-        <p className="mt-2 max-w-[32ch] text-sm leading-relaxed text-muted">
-          <LineReveal delay={0.06}>{plate.line}</LineReveal>
-        </p>
+        <p className="mt-2 max-w-[32ch] text-sm leading-relaxed text-muted">{plate.line}</p>
       </div>
     </article>
   );

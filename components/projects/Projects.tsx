@@ -11,9 +11,7 @@ export function Projects() {
       <div className="mx-auto w-full max-w-[1180px]">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
-            <p className="type-kicker text-accent">
-              <LineReveal>Selected work</LineReveal>
-            </p>
+            <p className="type-kicker text-accent">Selected work</p>
             <h2 className="type-title mt-4 max-w-xl">
               <LineReveal>Selected work.</LineReveal>
             </h2>
@@ -171,25 +169,19 @@ function ProjectFace({
       </motion.div>
       <div className={flip ? "md:order-1" : ""}>
         <p className="text-[0.8125rem] font-semibold tracking-[0.06em] text-accent">
-          <LineReveal>
-            {number} / {project.tag}
-          </LineReveal>
+          {number} / {project.tag}
         </p>
         <h3 className="mt-3 font-serif text-[clamp(1.75rem,3vw,2.5rem)] leading-[1.05] tracking-[-0.04em] transition-colors duration-300 group-hover:text-accent">
-          <LineReveal delay={0.06}>{project.title}</LineReveal>
+          {project.title}
         </h3>
         <div className="mt-3 flex flex-wrap gap-x-4 gap-y-2 text-sm text-muted">
           {tags.map((tag) => (
-            <span key={tag}>
-              <LineReveal inline>{tag}</LineReveal>
-            </span>
+            <span key={tag}>{tag}</span>
           ))}
         </div>
-        <p className="mt-[18px] max-w-[38ch] text-base leading-relaxed text-ink/75">
-          <LineReveal delay={0.1}>{project.line}</LineReveal>
-        </p>
+        <p className="mt-[18px] max-w-[38ch] text-base leading-relaxed text-ink/75">{project.line}</p>
         <span className="mt-5 inline-flex items-center gap-2 text-sm text-accent">
-          <LineReveal inline>View</LineReveal>
+          View
           <span aria-hidden="true">→</span>
         </span>
       </div>

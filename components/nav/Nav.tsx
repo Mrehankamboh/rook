@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { RefreshWord } from "@/components/motion/LineReveal";
 import { LiquidNav } from "@/components/nav/LiquidNav";
 import { FillLink } from "@/components/ui/Buttons";
 
@@ -40,7 +39,7 @@ export function Nav() {
     >
       <div className="mx-auto flex h-16 frame items-center justify-between gap-3 px-4 sm:h-[4.5rem] sm:px-8 lg:px-12">
         <a href="#top" className="font-serif text-[1.55rem] leading-none tracking-[-0.04em] text-ink sm:text-[1.7rem]">
-          <RefreshWord text="ROOK" />
+          ROOK
         </a>
         <nav aria-label="Primary" className="hidden md:block">
           <LiquidNav />

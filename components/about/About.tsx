@@ -24,7 +24,7 @@ export function About() {
         <div className="flex flex-col justify-center px-4 py-12 sm:px-8 md:py-16 lg:px-14 lg:py-24">
           <p className="type-kicker flex items-center gap-3 text-muted">
             <span className="h-px w-8 bg-accent" />
-            <LineReveal>About</LineReveal>
+            About
           </p>
           <h2 className="type-title mt-5 max-w-xl">
             <LineReveal>We hold the work</LineReveal>
@@ -34,29 +34,21 @@ export function About() {
             </LineReveal>
           </h2>
           <p className="type-lead mt-8 max-w-md text-muted">
-            <LineReveal delay={0.2}>
-              ROOK is a small studio for identity, websites, and the still art that frames them. We would rather remove a piece than add one.
-            </LineReveal>
+            ROOK is a small studio for identity, websites, and the still art that frames them. We would rather remove a piece than add one.
           </p>
           <p className="type-lead mt-4 max-w-md text-muted">
-            <LineReveal delay={0.28}>
-              Black carries the page. Red is allowed in one place at a time: a word, a rule, a plate. The limit is what makes it look finished.
-            </LineReveal>
+            Black carries the page. Red is allowed in one place at a time: a word, a rule, a plate. The limit is what makes it look finished.
           </p>
 
           <ul className="mt-10 border-t border-white/10">
             {practices.map((item) => (
               <li key={item.index} className="group/row grid grid-cols-[auto_1fr] gap-x-5 border-b border-white/10 py-4">
-                <span className="pt-1 text-[11px] tracking-[0.18em] text-accent">
-                  <LineReveal inline>{item.index}</LineReveal>
-                </span>
+                <span className="pt-1 text-[11px] tracking-[0.18em] text-accent">{item.index}</span>
                 <div>
                   <p className="font-serif text-[clamp(1.35rem,1rem+1.2vw,1.7rem)] tracking-[-0.03em] transition-transform duration-500 group-hover/row:translate-x-1">
-                    <LineReveal>{item.title}</LineReveal>
+                    {item.title}
                   </p>
-                  <p className="mt-1 text-sm text-muted">
-                    <LineReveal delay={0.06}>{item.line}</LineReveal>
-                  </p>
+                  <p className="mt-1 text-sm text-muted">{item.line}</p>
                 </div>
               </li>
             ))}
@@ -73,11 +65,9 @@ export function About() {
             key={fact.label}
             className="group border-white/10 px-4 py-6 sm:border-l sm:px-8 sm:py-8 sm:first:border-l-0 lg:px-12 lg:py-10"
           >
-            <dt className="type-kicker text-muted">
-              <LineReveal>{fact.label}</LineReveal>
-            </dt>
+            <dt className="type-kicker text-muted">{fact.label}</dt>
             <dd className="mt-2 font-serif text-[clamp(1.8rem,1rem+3vw,3rem)] tracking-[-0.04em] text-ink transition-colors duration-300 group-hover:text-accent">
-              <LineReveal delay={0.06}>{fact.value}</LineReveal>
+              {fact.value}
             </dd>
           </div>
         ))}
