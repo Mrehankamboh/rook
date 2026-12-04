@@ -9,7 +9,7 @@ export function Projects() {
   return (
     <section id="projects" className="scroll-mt-24 py-16 sm:scroll-mt-28 sm:py-24 lg:py-32">
       <div className="frame">
-      <div className="w-full max-w-[1180px]">
+      <div className="mx-auto w-full max-w-[1180px]">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <p className="type-kicker text-accent">Selected work</p>

@@ -87,8 +87,9 @@ function Letters({
               <span key={`w-${cursor.i}-${partIndex}`} className="inline-block whitespace-nowrap">
                 {Array.from(part).map((char) => {
                   const index = cursor.i++;
+                  const descends = /[gjpqy]/i.test(char);
                   return (
-                    <span key={index} className="inline-block overflow-hidden pb-[0.02em] align-baseline">
+                    <span key={index} className={`inline-block overflow-hidden align-baseline ${descends ? "pb-[0.2em]" : "pb-[0.02em]"}`}>
                       <motion.span
                         className="inline-block"
                         initial={{ y: "110%" }}

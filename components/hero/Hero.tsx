@@ -33,7 +33,7 @@ export function Hero() {
             <PlayReveal play={play} delay={0.22}>
               work. Keep
             </PlayReveal>
-            <PlayReveal play={play} delay={0.32}>
+            <PlayReveal play={play} delay={0.32} className="!mb-0 !pb-[0.22em]">
               <span className="text-accent italic">the edge.</span>
             </PlayReveal>
           </h1>
