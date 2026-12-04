@@ -45,7 +45,7 @@ export function Contact() {
   }
 
   return (
-    <section id="contact" className="scroll-mt-24 border-t border-white/10 px-4 py-16 sm:scroll-mt-28 sm:px-8 sm:py-24 lg:px-12 lg:py-32">
+    <section id="contact" className="scroll-mt-24 border-t border-white/10 py-16 sm:scroll-mt-28 sm:py-24 lg:py-32">
       <div className="frame mx-auto grid items-start gap-12 lg:grid-cols-12 lg:gap-16">
         <div className="lg:col-span-5 lg:pt-2">
           <p className="type-kicker text-accent">Contact</p>

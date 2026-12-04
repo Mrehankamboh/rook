@@ -21,7 +21,7 @@ export function Footer() {
         aria-hidden="true"
         className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,#100e0c_0%,rgba(16,14,12,0.92)_70%,rgba(16,14,12,0.55)_100%)] sm:bg-[linear-gradient(90deg,#100e0c_0%,#100e0c_34%,rgba(16,14,12,0.82)_56%,rgba(16,14,12,0.28)_100%)]"
       />
-      <div className="relative z-10 mx-auto grid frame gap-12 px-4 py-16 sm:px-8 sm:py-20 md:grid-cols-2 lg:grid-cols-12 lg:gap-10 lg:px-12 lg:py-28">
+      <div className="relative z-10 mx-auto grid frame gap-12 py-16 sm:py-20 md:grid-cols-2 lg:grid-cols-12 lg:gap-10 lg:py-28">
         <div className="lg:col-span-6">
           <p className="type-kicker text-muted">Footer</p>
           <h2 className="type-title mt-4 max-w-xl">
@@ -46,7 +46,7 @@ export function Footer() {
           >
             hello@rook.studio
           </a>
-          <p className="mt-4 text-sm leading-relaxed text-muted">
+          <p className="mt-4 text-sm leading-snug text-muted">
             Lisbon
             <span className="mt-1 block">New work, {year}</span>
           </p>
@@ -80,8 +80,8 @@ export function Footer() {
         </nav>
       </div>
 
-      <div className="relative z-10 border-t border-white/10 bg-bg/80 px-4 backdrop-blur-md sm:px-8 lg:px-12">
-        <p className="flex justify-center font-serif text-[clamp(3.4rem,20vw,11rem)] leading-[0.8] tracking-[-0.06em] text-ink min-[1920px]:text-[clamp(9rem,16vw,15rem)] min-[2560px]:text-[clamp(11rem,13vw,18rem)]">
+      <div className="relative z-10 border-t border-white/10 bg-bg/80 backdrop-blur-md">
+        <p className="flex justify-center font-serif text-[clamp(3.4rem,20vw,11rem)] leading-[0.92] tracking-[-0.04em] text-ink min-[1920px]:text-[clamp(9rem,16vw,15rem)] min-[2560px]:text-[clamp(11rem,13vw,18rem)]">
           <span className="inline-flex flex-col items-stretch">
             <span>
               ROO<span className="text-accent">K</span>
@@ -91,13 +91,15 @@ export function Footer() {
         </p>
       </div>
 
-      <div className="type-kicker relative z-10 flex flex-wrap items-center justify-between gap-3 border-t border-white/10 bg-bg px-4 py-4 text-muted sm:px-8 lg:px-12">
+      <div className="relative z-10 border-t border-white/10 bg-bg">
+        <div className="type-kicker frame flex flex-wrap items-center justify-between gap-3 py-4 text-muted">
         <p>
           © {year} ROOK
         </p>
         <a href="#top" className="transition-colors duration-300 hover:text-ink">
           Back to top
         </a>
+        </div>
       </div>
     </footer>
   );

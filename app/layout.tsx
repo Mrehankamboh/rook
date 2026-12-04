@@ -1,18 +1,11 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Bodoni_Moda, Geist } from "next/font/google";
+import { Inter } from "next/font/google";
 import "./globals.css";
 
-const sans = Geist({
-  variable: "--font-geist",
+const sans = Inter({
+  variable: "--font-inter",
   subsets: ["latin"],
-  display: "swap",
-});
-
-const serif = Bodoni_Moda({
-  variable: "--font-bodoni",
-  subsets: ["latin"],
-  weight: ["400", "500"],
   style: ["normal", "italic"],
   display: "swap",
 });
@@ -29,7 +22,7 @@ export const viewport: Viewport = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en" className={`${sans.variable} ${serif.variable} h-full antialiased`}>
+    <html lang="en" className={`${sans.variable} h-full antialiased`}>
       <body className="min-h-full bg-bg font-sans text-ink">{children}</body>
     </html>
   );

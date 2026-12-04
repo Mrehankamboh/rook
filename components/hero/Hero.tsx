@@ -24,11 +24,8 @@ export function Hero() {
         className="hero-read pointer-events-none absolute inset-0"
       />
       <div className="relative z-10 frame mx-auto flex w-full flex-1 flex-col justify-end min-[1800px]:justify-center">
-        <div className="flex flex-col justify-end px-5 pt-28 pb-24 sm:px-8 lg:max-w-[980px] lg:px-12 lg:pt-32 lg:pb-36 xl:max-w-[1120px] min-[1800px]:max-w-[72rem] min-[1800px]:pt-0 min-[1800px]:pb-40">
-          <p className="type-kicker flex items-center gap-3 text-muted">
-            <span className="h-1.5 w-1.5 rounded-full bg-accent" />
-            Design studio
-          </p>
+        <div className="flex flex-col justify-end pt-28 pb-24 lg:max-w-[980px] lg:pt-32 lg:pb-36 xl:max-w-[1120px] min-[1800px]:max-w-[72rem] min-[1800px]:pt-0 min-[1800px]:pb-40">
+          <p className="type-kicker mark-dot text-muted">Design studio</p>
           <h1 className="type-display mt-5 max-w-[12ch] text-ink">
             <PlayReveal play={play} delay={0.12}>
               Shape the
@@ -51,15 +48,17 @@ export function Hero() {
         </div>
       </div>
 
-      <dl className="relative z-10 grid grid-cols-2 border-t border-white/15 bg-bg/70 backdrop-blur-md sm:grid-cols-4">
+      <dl className="relative z-10 border-t border-white/15 bg-bg/70 backdrop-blur-md">
+        <div className="frame grid grid-cols-2 sm:grid-cols-4">
         {strip.map((item) => (
-          <div key={item.label} className="border-white/10 px-4 py-3.5 sm:border-l sm:px-8 sm:py-4 sm:first:border-l-0 lg:px-12">
+          <div key={item.label} className="border-white/10 py-3.5 sm:border-l sm:py-4 sm:pl-8 sm:first:border-l-0 sm:first:pl-0">
             <dt className="type-kicker text-muted">{item.label}</dt>
             <dd className="mt-1 font-serif text-base leading-tight tracking-[-0.03em] text-ink sm:text-lg">
               {item.value}
             </dd>
           </div>
         ))}
+        </div>
       </dl>
     </section>
   );

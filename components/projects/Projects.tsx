@@ -7,8 +7,9 @@ import { projects } from "@/lib/content";
 
 export function Projects() {
   return (
-    <section id="projects" className="scroll-mt-24 px-4 py-16 sm:scroll-mt-28 sm:px-8 sm:py-24 lg:px-12 lg:py-32">
-      <div className="mx-auto w-full max-w-[1180px]">
+    <section id="projects" className="scroll-mt-24 py-16 sm:scroll-mt-28 sm:py-24 lg:py-32">
+      <div className="frame">
+      <div className="w-full max-w-[1180px]">
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div>
             <p className="type-kicker text-accent">Selected work</p>
@@ -26,6 +27,7 @@ export function Projects() {
             <ProjectRow key={project.title} project={project} index={index} count={projects.length} />
           ))}
         </div>
+      </div>
       </div>
     </section>
   );
@@ -179,7 +181,7 @@ function ProjectFace({
             <span key={tag}>{tag}</span>
           ))}
         </div>
-        <p className="mt-[18px] max-w-[38ch] text-base leading-relaxed text-ink/75">{project.line}</p>
+        <p className="mt-[18px] max-w-[38ch] text-base leading-snug text-ink/75">{project.line}</p>
         <span className="mt-5 inline-flex items-center gap-2 text-sm text-accent">
           View
           <span aria-hidden="true">→</span>

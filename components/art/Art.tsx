@@ -7,7 +7,7 @@ export function Art() {
   const [lead, chamber, signal, fold, pair] = art;
 
   return (
-    <section id="art" className="scroll-mt-24 border-t border-white/10 px-4 py-16 sm:scroll-mt-28 sm:px-8 sm:py-24 lg:px-12 lg:py-32">
+    <section id="art" className="scroll-mt-24 border-t border-white/10 py-16 sm:scroll-mt-28 sm:py-24 lg:py-32">
       <div className="mx-auto frame">
         <div className="flex flex-wrap items-end justify-between gap-8 border-b border-white/10 pb-8">
           <div className="max-w-xl">
@@ -15,7 +15,7 @@ export function Art() {
             <h2 className="type-title mt-4">
               <LineReveal delay={0.06}>Plates.</LineReveal>
             </h2>
-            <p className="mt-5 max-w-md text-base leading-relaxed text-ink/75">
+            <p className="mt-5 max-w-md text-base leading-snug text-ink/75">
               Five studies in black, warm paper, and one red. Each plate holds a single gesture.
             </p>
           </div>
@@ -66,7 +66,7 @@ function Plate({
           </h3>
           <span className="font-serif text-lg leading-none text-accent">{plate.index}</span>
         </div>
-        <p className="mt-2 max-w-[32ch] text-sm leading-relaxed text-muted">{plate.line}</p>
+        <p className="mt-2 max-w-[32ch] text-sm leading-snug text-muted">{plate.line}</p>
       </div>
     </article>
   );

@@ -37,9 +37,10 @@ export function Nav() {
         stuck || open ? "bg-bg" : ""
       }`}
     >
-      <div className="mx-auto flex h-16 frame items-center justify-between gap-3 px-4 sm:h-[4.5rem] sm:px-8 lg:px-12">
-        <a href="#top" className="font-serif text-[1.55rem] leading-none tracking-[-0.04em] text-ink sm:text-[1.7rem]">
-          ROOK
+      <div className="mx-auto flex h-16 frame items-center justify-between gap-3 sm:h-[4.5rem]">
+        <a href="#top" aria-label="ROOK" className="flex items-center">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src="/logo.png" alt="ROOK" width={425} height={420} className="h-9 w-auto sm:h-10" />
         </a>
         <nav aria-label="Primary" className="hidden md:block">
           <LiquidNav />

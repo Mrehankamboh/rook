@@ -5,7 +5,7 @@ import { services } from "@/lib/content";
 
 export function Services() {
   return (
-    <section id="services" className="scroll-mt-24 px-4 py-16 sm:scroll-mt-28 sm:px-8 sm:py-24 lg:px-12 lg:py-32">
+    <section id="services" className="scroll-mt-24 py-16 sm:scroll-mt-28 sm:py-24 lg:py-32">
       <div className="mx-auto frame">
         <p className="type-kicker text-muted">Services</p>
         <h2 className="type-title mt-4 max-w-xl">
@@ -23,14 +23,14 @@ export function Services() {
                 aria-hidden="true"
                 className="absolute bottom-0 left-0 h-px w-full origin-left scale-x-0 bg-accent transition-transform duration-500 ease-[cubic-bezier(0.76,0,0.24,1)] group-hover:scale-x-100 group-focus-visible:scale-x-100"
               />
-              <div className="grid items-baseline gap-3 md:grid-cols-[4.5rem_minmax(0,0.8fr)_minmax(0,1.2fr)] md:gap-10">
+              <div className="grid items-baseline gap-3 md:grid-cols-[4.5rem_minmax(0,0.9fr)_minmax(0,1.1fr)] md:items-center md:gap-8">
                 <span className="font-serif text-xl tracking-[-0.04em] text-muted transition-colors duration-300 group-hover:text-accent">
                   0{index + 1}
                 </span>
                 <h3 className="font-serif text-[clamp(1.75rem,1.1rem+2.4vw,3.4rem)] leading-none tracking-[-0.03em] transition-transform duration-500 ease-[cubic-bezier(0.76,0,0.24,1)] group-hover:translate-x-2">
                   {service.title}
                 </h3>
-                <p className="type-lead max-w-md text-muted md:translate-y-1 md:opacity-70 md:transition md:duration-500 md:group-hover:translate-y-0 md:group-hover:opacity-100 md:group-focus-within:translate-y-0 md:group-focus-within:opacity-100">
+                <p className="type-lead max-w-md text-muted md:opacity-70 md:transition-opacity md:duration-500 md:group-hover:opacity-100 md:group-focus-within:opacity-100">
                   {service.line}
                 </p>
               </div>

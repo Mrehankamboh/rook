@@ -88,7 +88,7 @@ function Letters({
                 {Array.from(part).map((char) => {
                   const index = cursor.i++;
                   return (
-                    <span key={index} className="inline-block overflow-hidden pb-[0.12em] align-baseline">
+                    <span key={index} className="inline-block overflow-hidden pb-[0.02em] align-baseline">
                       <motion.span
                         className="inline-block"
                         initial={{ y: "110%" }}
@@ -163,7 +163,7 @@ export function LineReveal({
   const letters = countLetters(children);
 
   return (
-    <span ref={ref} className={`${inline ? "inline" : "block"} overflow-hidden pb-[0.08em] ${className}`}>
+    <span ref={ref} className={`${inline ? "inline" : "block"} -mb-[0.08em] overflow-hidden pb-[0.04em] ${className}`}>
       {letters > 0 ? (
         <Letters show={show} moving={moving} delay={delay}>
           {children}
@@ -194,7 +194,7 @@ export function PlayReveal({
   const letters = countLetters(children);
 
   return (
-    <span className={`block overflow-hidden pb-[0.08em] ${className}`}>
+    <span className={`-mb-[0.12em] block overflow-hidden pb-[0.04em] ${className}`}>
       {letters > 0 ? (
         <Letters show={show} moving={moving} delay={delay}>
           {children}

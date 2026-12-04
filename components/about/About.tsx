@@ -7,7 +7,7 @@ import { facts, practices } from "@/lib/content";
 export function About() {
   return (
     <section id="about" className="scroll-mt-28 border-t border-white/10 bg-raised">
-      <div className="mx-auto grid frame md:grid-cols-2">
+      <div className="frame is-bleed grid md:grid-cols-2">
         <figure className="group relative min-h-[18rem] overflow-hidden sm:min-h-[22rem] md:min-h-full">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
@@ -15,17 +15,14 @@ export function About() {
             alt="A cream sheet and a black plate on the studio table."
             className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] group-hover:scale-[1.03]"
           />
-          <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 bg-gradient-to-t from-[#090807] via-[#090807]/70 to-transparent px-4 pt-16 pb-5 sm:px-8 lg:px-10">
+          <figcaption className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-4 bg-gradient-to-t from-[#090807] via-[#090807]/70 to-transparent px-4 pt-16 pb-5 sm:px-8 lg:px-12">
             <span className="type-kicker text-ink/80">The table</span>
             <span className="type-kicker text-accent">Lisbon</span>
           </figcaption>
         </figure>
 
-        <div className="flex flex-col justify-center px-4 py-12 sm:px-8 md:py-16 lg:px-14 lg:py-24">
-          <p className="type-kicker flex items-center gap-3 text-muted">
-            <span className="h-px w-8 bg-accent" />
-            About
-          </p>
+        <div className="flex flex-col justify-center px-4 py-12 sm:px-8 md:py-16 lg:px-12 lg:py-24">
+          <p className="type-kicker mark-rule text-muted">About</p>
           <h2 className="type-title mt-5 max-w-xl">
             <LineReveal>We hold the work</LineReveal>
             <LineReveal delay={0.08}>until it feels quiet</LineReveal>
@@ -59,11 +56,11 @@ export function About() {
         </div>
       </div>
 
-      <dl className="mx-auto grid frame grid-cols-3 border-t border-white/10">
+      <dl className="frame grid grid-cols-3 gap-x-3 border-t border-white/10 sm:gap-x-0">
         {facts.map((fact) => (
           <div
             key={fact.label}
-            className="group border-white/10 px-4 py-6 sm:border-l sm:px-8 sm:py-8 sm:first:border-l-0 lg:px-12 lg:py-10"
+            className="group border-white/10 py-6 sm:border-l sm:py-8 sm:pl-8 sm:first:border-l-0 sm:first:pl-0 lg:py-10"
           >
             <dt className="type-kicker text-muted">{fact.label}</dt>
             <dd className="mt-2 font-serif text-[clamp(1.8rem,1rem+3vw,3rem)] tracking-[-0.04em] text-ink transition-colors duration-300 group-hover:text-accent">
