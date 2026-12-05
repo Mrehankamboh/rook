@@ -26,17 +26,17 @@ export function Hero() {
         <div className="lg:max-w-[980px] xl:max-w-[1120px] min-[1800px]:max-w-[72rem]">
           <p className="type-kicker mark-dot text-muted">Design studio</p>
           <h1 className="type-display mt-5 max-w-[12ch] text-ink">
-            <PlayReveal play={play} delay={0.12}>
+            <PlayReveal play={play} delay={0.12} className="!-mb-[0.28em]">
               Shape the
             </PlayReveal>
-            <PlayReveal play={play} delay={0.22}>
+            <PlayReveal play={play} delay={0.22} className="!-mb-[0.28em]">
               work. Keep
             </PlayReveal>
-            <PlayReveal play={play} delay={0.32} className="!mb-0 !pb-[0.22em]">
+            <PlayReveal play={play} delay={0.32} className="!mb-0 !pb-[0.08em]">
               <span className="text-accent italic">the edge.</span>
             </PlayReveal>
           </h1>
-          <p className="type-lead mt-6 max-w-[34rem] text-muted">
+          <p className="type-lead mt-6 max-w-[34rem] leading-[1.65] text-muted">
             A studio for identity, websites, and the art that frames them. We edit until the page feels inevitable.
           </p>
           <div className="mt-6 flex flex-col gap-3 pb-6 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4 lg:mt-8 lg:pb-8">

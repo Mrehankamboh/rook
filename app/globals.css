@@ -59,8 +59,8 @@ p {
   font-weight: 500;
   /* Width sets the size; height caps it so the headline, lead, and buttons stay on screen. */
   font-size: min(11.5svh, clamp(3.5rem, 0.4rem + 8.4vw, 8.75rem));
-  line-height: 0.9;
-  letter-spacing: -0.03em;
+  line-height: 0.88;
+  letter-spacing: -0.05em;
 }
 
 .type-title {
