@@ -14,17 +14,16 @@ export function Hero() {
   const play = useRefreshPlay();
 
   return (
-    <section id="top" className="relative flex min-h-[100svh] flex-col overflow-hidden bg-bg lg:h-[100svh]">
-      <div
-        aria-hidden="true"
-        className="hero-scene scene-bg pointer-events-none absolute inset-0"
-      />
+    <section id="top" className="relative flex flex-col bg-bg">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0 overflow-hidden">
+        <div className="hero-scene scene-bg absolute inset-0" />
+      </div>
       <div
         aria-hidden="true"
         className="hero-read pointer-events-none absolute inset-0"
       />
-      <div className="relative z-10 frame mx-auto flex w-full flex-1 flex-col justify-end min-[1800px]:justify-center">
-        <div className="flex flex-col justify-end pt-28 pb-24 lg:max-w-[980px] lg:pt-32 lg:pb-36 xl:max-w-[1120px] min-[1800px]:max-w-[72rem] min-[1800px]:pt-0 min-[1800px]:pb-40">
+      <div className="relative z-10 frame mx-auto flex w-full flex-col pt-24 lg:pt-28">
+        <div className="lg:max-w-[980px] xl:max-w-[1120px] min-[1800px]:max-w-[72rem]">
           <p className="type-kicker mark-dot text-muted">Design studio</p>
           <h1 className="type-display mt-5 max-w-[12ch] text-ink">
             <PlayReveal play={play} delay={0.12}>
@@ -40,10 +39,16 @@ export function Hero() {
           <p className="type-lead mt-6 max-w-[34rem] text-muted">
             A studio for identity, websites, and the art that frames them. We edit until the page feels inevitable.
           </p>
-          <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-3">
-            <FillLink href="#contact">Start a project</FillLink>
-            <OutlineLink href="#projects">View projects</OutlineLink>
-            <TextLink href="#about">The studio</TextLink>
+          <div className="mt-6 flex flex-col gap-3 pb-6 sm:flex-row sm:flex-wrap sm:items-center sm:gap-x-4 lg:mt-8 lg:pb-8">
+            <FillLink href="#contact" className="w-full sm:w-auto sm:min-w-[9.5rem]">
+              Start a project
+            </FillLink>
+            <OutlineLink href="#projects" className="w-full sm:w-auto sm:min-w-[9.5rem]">
+              View projects
+            </OutlineLink>
+            <TextLink href="#about" className="self-start">
+              The studio
+            </TextLink>
           </div>
         </div>
       </div>
